@@ -26,7 +26,7 @@ void put_nbr2(int n)
     write(1, &c, 1);
 }
 
-int my_putstr(char const *str)
+int my_strlen(char const *str)
 {
     int i = 0;
     int w = 0;
@@ -40,5 +40,6 @@ int my_putstr(char const *str)
     } else {
         put_nbr2(w);
     }
+    my_putchar('\n');
     return (0);
 }
