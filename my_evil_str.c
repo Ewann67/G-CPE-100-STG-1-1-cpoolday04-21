@@ -32,13 +32,11 @@ void put_nbr2(int n)
 int my_strlen(char const *str2)
 {
     int i = 0;
-    int w = 0;
 
     while (str2[i] != '\0'){
-        w++;
         i++;
     }
-    return (w);
+    return (i);
 }
 
 char * my_evil_str(char *str)
