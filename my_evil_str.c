@@ -5,6 +5,9 @@
 ** day03
 */
 
+#include <stdio.h>
+#include <unistd.h>
+
 void my_putchar(char c)
 {
     write(1, &c, 1);
@@ -38,23 +41,18 @@ int my_strlen(char const *str2)
     return (w);
 }
 
-char* my_evil_str(char *str)
+char * my_evil_str(char *str)
 {
-   int  len =  my_strlen(str);
-   char temp;
-   int i = 0;
-   len--;
-   for(int w = len; w > i; w--)
-       {
-           temp = str[i];
-           str[i] = str[w];
-           str[w] = temp;
-           i++;
-       }
-   return str;
-}
+    int len = my_strlen(str);
+    char temp;
+    int i = 0;
 
-int main(void)
-{
-    printf("%s", my_evil_str(strdup("hello")));
+    len--;
+    for (int w = len; w > i; w--){
+        temp = str[i];
+        str[i] = str[w];
+        str[w] = temp;
+        i++;
+    }
+    return str;
 }
