@@ -33,5 +33,5 @@ int my_strlen(char const *str)
     while (str[i] != '\0'){
         i++;
     }
-    return (0);
+    return (i);
 }
