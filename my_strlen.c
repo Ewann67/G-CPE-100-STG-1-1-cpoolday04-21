@@ -29,17 +29,9 @@ void put_nbr2(int n)
 int my_strlen(char const *str)
 {
     int i = 0;
-    int w = 0;
 
     while (str[i] != '\0'){
-        w++;
         i++;
     }
-    if (w <= 9){
-        put_nbr1(w);
-    } else {
-        put_nbr2(w);
-    }
-    my_putchar('\n');
     return (0);
 }
